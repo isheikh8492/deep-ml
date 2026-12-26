@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T00:26:09.017Z",
+  "generated_at": "2026-12-26T00:34:55.626Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -226,6 +226,19 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-26T00:26:16.781Z",
       "last_pushed_at": "2026-12-26T00:26:16.781Z"
+    },
+    "problem:195": {
+      "kind": "problem",
+      "id": "195",
+      "title": "Matrix Determinant & Trace",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/195",
+      "path": "problems/0195-matrix-determinant-trace",
+      "first_solved_at": "2026-12-26T00:35:03.474Z",
+      "last_pushed_at": "2026-12-26T00:35:03.474Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
