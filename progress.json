@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:43:37.512Z",
+  "generated_at": "2026-12-26T04:44:07.860Z",
   "items": {
     "problem:2": {
       "kind": "problem",
@@ -286,7 +286,7 @@
       "url": "https://www.deep-ml.com/problems/308",
       "path": "problems/0308-gradient-direction-and-magnitude",
       "first_solved_at": "2026-12-26T04:43:45.257Z",
-      "last_pushed_at": "2026-12-26T04:43:45.257Z",
+      "last_pushed_at": "2026-12-26T04:44:15.992Z",
       "language": "python",
       "lines": 23
     }

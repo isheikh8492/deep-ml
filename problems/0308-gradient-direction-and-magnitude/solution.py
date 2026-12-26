@@ -17,6 +17,6 @@ def gradient_direction_magnitude(gradient: list) -> dict:
     mag = (sum([x ** 2 for x in gradient])) ** (1 / 2)
     return {
         "magnitude": mag,
-        "direction": [x / mag for x in gradient] if mag != 0 else [0, 0],
-        "descent_direction": [-x / mag for x in gradient]  if mag != 0 else [0, 0],
+        "direction": [x / mag for x in gradient] if mag != 0 else [0] * len(gradient),
+        "descent_direction": [-x / mag for x in gradient]  if mag != 0 else [0] * len(gradient),
     }
